@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "343382445714",
+    "project_id": "quickfind-b240f",
+    "storage_bucket": "quickfind-b240f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343382445714:android:6b65132d173091d074e04b",
+        "android_client_info": {
+          "package_name": "com.findItFast.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-xyD9ZmNJdnBbGUb1zow_X5i7hFuu7Wo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

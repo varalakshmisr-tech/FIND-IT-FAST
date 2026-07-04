@@ -27,9 +27,17 @@
 
 ## 📸 Screenshots
 
-<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center;">
-  <img src="https://ik.imagekit.io/xaui7gvqp/finditfast/IMG-20250414-WA0022.jpg?updatedAt=1744647874126" alt="Find It Fast 1" width="400" style="margin: 10px;">
-  <img src="https://ik.imagekit.io/xaui7gvqp/finditfast/IMG-20250414-WA0021.jpg?updatedAt=1744647874062" alt="Find It Fast 2" width="400" style="margin: 10px;">
-  <img src="https://ik.imagekit.io/xaui7gvqp/finditfast/IMG-20250414-WA0019.jpg?updatedAt=1744647873749" alt="Find It Fast 3" width="400" style="margin: 10px;">
-  <img src="https://ik.imagekit.io/xaui7gvqp/finditfast/IMG-20250414-WA0020.jpg?updatedAt=1744647872966" alt="Find It Fast 4" width="400" style="margin: 10px;">
-</div>
+<p align="center">
+  <img src="images/screenshot_01.png" width="400"/>
+  <img src="images/screenshot_02.png" width="400"/>
+</p>
+
+<p align="center">
+  <img src="images/screenshot_03.png" width="400"/>
+  <img src="images/screenshot_04.png" width="400"/>
+</p>
+
+<p align="center">
+  <img src="images/screenshot_05.png" width="400"/>
+  <img src="images/screenshot_06.png" width="400"/>
+</p>
